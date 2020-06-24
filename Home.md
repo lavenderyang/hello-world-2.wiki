@@ -1,2 +1,2 @@
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Firis.ai%2Fwp-content%2Fuploads%2F2016%2F01%2Fmaxresdefault.jpg&imgrefurl=https%3A%2F%2Firis.ai%2Fjourney%2Fhello-world%2F&tbnid=h-qoBLV7lwQMkM&vet=12ahUKEwjihf2zoJnqAhXeh0sFHc73BqQQMygPegUIARD0AQ..i&docid=DXMOqU9Qu9f2XM&w=1600&h=900&q=hello%20world&safe=active&ved=2ahUKEwjihf2zoJnqAhXeh0sFHc73BqQQMygPegUIARD0AQ)
+![](https://static1.squarespace.com/static/593df14037c58172ed4d5ac9/593df1f303596e06e98edd75/5945989cccf210058d2d32e7/1498009710416/helloworld.png?format=1000w)
 Welcome to the hello-world-2 wiki!
